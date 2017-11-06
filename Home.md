@@ -10,7 +10,7 @@ Date | Description
 #### Contents
 Name | Description
 ---- | -----------
-Vertex | Represents a vertex (Graph Theory.
+Vertex | Represents a vertex (Graph Theory).
 Edge | Represents an edge (Graph Theory).
 Graph | Represents a graph (Graph Theory).
 DOTFormatProvider | Represents a DOT notation format provider.
